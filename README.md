@@ -117,7 +117,6 @@ Server side testing can be done by adding python tests under `tests` folder, usi
 
 To run tests: `python -m unittest discover ./tests`.
 
-
 Heroku deployment
 -----------------
 1. Create an account on [Heroku](http://heroku.com)
@@ -131,3 +130,5 @@ Heroku deployment
     1. Create tables: `python models.py`
     1. Populate data: `python process.py`
 1. Navigate to http://anyway-*you*.herokuapp.com
+
+test 2 
