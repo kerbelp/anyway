@@ -118,6 +118,7 @@ Our Slack channel is connected to the relevant git notifications.
 Ask galraij to add you and use it to keep in touch with the team while off-campus.
 Questions are always welcome.
 
+test 3
 
 **Points of Contacts**
 
